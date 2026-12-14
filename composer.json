@@ -7,15 +7,15 @@
     "prefer-stable": true,
     "require": {
         "php": ">=8.2",
-        "spryker/product-list": "^1.10.0",
+        "spryker/product-list": "^1.11.0",
         "spryker/product-list-data-import": "^0.1.0",
         "spryker/product-list-gui": "^3.3.0",
         "spryker/product-list-search": "^2.11.0",
-        "spryker/product-list-storage": "^1.21.0"
+        "spryker/product-list-storage": "^1.22.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     },
     "suggest": {
